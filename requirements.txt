@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+Pillow
+reportlab
+torch
+transformers
+safetensors
+accelerate
+soundfile
